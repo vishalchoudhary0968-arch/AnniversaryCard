@@ -27,3 +27,14 @@
   });
 
 }());
+window.addEventListener("load", () => {
+  const music = document.getElementById("bg-music");
+
+  music.muted = false;
+  music.volume = 0.7;
+
+  music.play().catch(() => {
+    console.log("Autoplay blocked by browser");
+  });
+});
+
