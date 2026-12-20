@@ -27,6 +27,7 @@
   });
 
 }());
+
 window.addEventListener("load", () => {
   const music = document.getElementById("bg-music");
 
